@@ -1,10 +1,10 @@
 <mainpage-leftcolumn-start />
 
-== 欢迎来到{{SITENAME}} ==
+== 欢迎来到上海市七宝中学附属鑫都实验中学 Wiki ==
 
 
 
-欢迎来到{{SITENAME}}！
+欢迎来到上海市七宝中学附属鑫都实验中学 Wiki
 
 == 关于Wiki ==
 [[File:Logo.webp|thumb|250x250px|七宝鑫都Logo]]

@@ -1,4 +1,4 @@
-<includeonly>
+`<includeonly>
 <infobox>
   <title source="title">
     <default>{{PAGENAME}}</default>
@@ -83,3 +83,4 @@
 
 {{Documentation}}
 </noinclude>
+`

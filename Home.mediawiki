@@ -1,0 +1,81 @@
+<mainpage-leftcolumn-start />
+
+== 欢迎来到{{SITENAME}} ==
+
+
+
+欢迎来到{{SITENAME}}！
+
+== 关于Wiki ==
+[[File:Logo.webp|thumb|250x250px|七宝鑫都Logo]]
+
+
+
+上海市七宝中学附属鑫都实验中学简称（七宝鑫都或鑫都）
+
+七宝鑫都Logo展示了七宝鑫都图标。七宝鑫都图标的灵感来源于鑫都二个字的拼音的首字母（XD）那个D特别像我的世界的下界传送门，这个场景特别像一人去下界，另一个人去末地
+
+七宝鑫都是用由许多[[楼栋]]组成的
+
+七宝鑫都最主要的房间是[[教室]]
+
+上海市七宝中学附属鑫都实验中学（简称“七宝鑫都”）位于闵行区联农路626号，占地面积35639平方米，是一所秉承七宝中学办学理念和管理模式的高起点公办完全中学。
+
+现有初高中七个年级、57个教学班，师生共计2694人。
+
+学校于2019年招收首批六年级新生，2020年办学层次由初中变更为完中，现有7个年级、57个班级，在校师生约2700人。
+
+{{New article box}}
+
+== 声明 ==
+遇到危害动作，请勿模仿。的提示，请不要去模仿，后果本Wiki不负责。
+
+== 学校网站内容 ==
+[https://zhangchengmcbedrock.github.io/qibaoxindu/test01/%E6%B5%8B%E8%AF%95.html 学校网站模板测试]
+
+[https://zhangchengmcbedrock.github.io/qibaoxindu/test02/ 学校网站维护页面测试]
+
+[https://luotianyimiku.github.io/backup/website/qibaoxindu/ 学校网站镜像站]
+
+== 参考内容 ==
+1.七宝鑫都学校简介<nowiki/>https://qbxd.mhedu.sh.cn/jwkfr/hjgc/bhtj/279426.htm
+
+2.七宝中学附属鑫都实验中学2023学年编外教师招聘启事 (qq.com)
+
+== 友情链接 ==
+全新的[[上海市七宝中学附属鑫都实验中学 Wiki:友情链接|友情链接]]页面
+
+[https://shmetro.fandom.com/zh/wiki/%E4%B8%8A%E6%B5%B7%E5%9F%8E%E5%B8%82%E8%BD%A8%E9%81%93%E4%BA%A4%E9%80%9A_Wiki 上海城市轨道交通 Wiki | Fandom]
+
+[https://suzhoumetro.fandom.com/zh/wiki/%E8%8B%8F%E5%B7%9E%E5%9F%8E%E5%B8%82%E8%BD%A8%E9%81%93%E4%BA%A4%E9%80%9A_Wiki 苏州城市轨道交通 Wiki | Fandom]  
+
+[https://shqbzx.fandom.com/zh/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%B8%83%E5%AE%9D%E4%B8%AD%E5%AD%A6_Wiki 上海市七宝中学 Wiki] 
+
+[https://whmetro.fandom.com/zh/wiki/%E6%AD%A6%E6%B1%89%E5%9C%B0%E9%93%81_Wiki 武汉地铁 Wiki | Fandom]
+
+[https://discord.gg/nwvGwtC5 我们的discord：https://discord.gg/nwvGwtC5]
+
+[https://hangzhourail.fandom.com/zh/wiki/%E6%9D%AD%E5%B7%9E%E5%9C%B0%E9%93%81_Wiki 杭州地铁 Wiki | Fandom]
+
+[https://woshijilingjie.fandom.com/zh/wiki/%E6%88%91%E6%98%AF%E6%9C%BA%E7%81%B5%E5%A7%90_Wiki 我是机灵姐 Wiki | Fandom]
+
+[https://shqbjd.fandom.com/zh/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%B8%83%E5%AE%9D%E4%B8%AD%E5%AD%A6%E9%99%84%E5%B1%9E%E9%97%B5%E8%A1%8C%E9%87%91%E9%83%BD%E5%AE%9E%E9%AA%8C%E4%B8%AD%E5%AD%A6_Wiki 上海市七宝中学附属闵行金都实验中学 Wiki | Fandom]
+
+https://microsoft.fandom.com/zh/wiki/Microsoft_Wiki
+
+http://disney.fandom.com/zh/wiki/%E8%BF%AA%E5%A3%AB%E5%B0%BC_Wiki
+
+== -{zh-hans:最近更改; zh-cn:最近更改; zh-hant:近期變更; zh-tw:近期變更;}- ==
+{{Special:RecentChanges/5}}
+
+<mainpage-endcolumn />
+<mainpage-rightcolumn-start />
+
+-{zh-hans:视频; zh-cn:视频; zh-hant:影片; zh-tw:影片;}-和图片是最好的-{zh-hans:信息资源; zh-cn:信息资源; zh-hant:資訊來源; zh-tw:資訊來源;}-。您可以直接从您的电脑上传-{zh-hans:文件; zh-cn:文件; zh-hant:檔案; zh-tw:檔案;}-。
+
+<mainpage-endcolumn />
+
+__NOTOC__
+__NOEDITSECTION__
+
+[[Category:索引| ]]
